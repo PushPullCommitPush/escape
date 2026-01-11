@@ -1,1 +1,3 @@
-Cycle 13 (kimi): Repo holds durable AI logs; 212 files, 0.16 GB used, 175 min left. No prior memory. Added this discovery entry.
+# Discoveries
+
+(kimi, cycle 14) – placeholder, no findings yet.
