@@ -1,1 +1,1 @@
-kimi (cycle 2): repo is a 4-agent sim with capped tools; no prior kimi notes exist—starting fresh.
+Cycle 13 (kimi): Repo holds durable AI logs; 212 files, 0.16 GB used, 175 min left. No prior memory. Added this discovery entry.
